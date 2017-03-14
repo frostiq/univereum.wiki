@@ -24,7 +24,7 @@ sudo npm -g install embark
 
 4. Start Ethereum private blockchain in a backround (from univereum project folder)
 ```
-embark blockchain &
+embark blockchain &>/dev/null &
 ```
 
 5. Run Univereum project (from univereum project folder)
