@@ -1,3 +1,7 @@
+Univereum project can be run on Linux, Windows or Mac.
+
+In this guide we will use Ubuntu OS, installation steps for other OS are similar.
+
 1. [Install node.js](https://nodejs.org/en/download/current/) (tested with v7.7.2)
 for Ubuntu:
 ```
