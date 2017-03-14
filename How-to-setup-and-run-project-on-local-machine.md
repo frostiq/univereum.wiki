@@ -17,7 +17,7 @@ sudo apt-get update
 sudo apt-get install ethereum
 ```
 
-3. [Install Embark framework](http://embark.readthedocs.io/en/2.4.0/installation.html) (tested with v2.0.4)
+3. [Install Embark framework](http://embark.readthedocs.io/en/2.4.0/installation.html) (tested with v2.4.0)
 ```
 sudo npm -g install embark
 ```
