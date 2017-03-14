@@ -27,7 +27,7 @@ sudo npm -g install embark
 embark blockchain &
 ```
 
-5. In separate terminal run Univereum project (from univereum project folder)
+5. Run Univereum project (from univereum project folder)
 ```
 embark run
 ```
