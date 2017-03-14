@@ -6,7 +6,7 @@ In this guide we will use Ubuntu OS, installation steps for other OS are similar
 for Ubuntu:
 ```
 curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
-sudo apt-get install -y nodejs build-essential
+sudo apt-get install nodejs build-essential
 ```
 
 2. [Install geth (Ethereum node)](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum)
