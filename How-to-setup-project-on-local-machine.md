@@ -19,7 +19,7 @@ sudo apt-get install ethereum
 
 3. [Install Embark framework](http://embark.readthedocs.io/en/2.4.0/installation.html) (tested with v2.0.4)
 ```
-npm -g install embark
+sudo npm -g install embark
 ```
 
 4. Start Ethereum private blockchain for development purpuses (from univereum project folder)
