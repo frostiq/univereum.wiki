@@ -29,12 +29,18 @@ npm install
 
 4. Start Ethereum private blockchain (from univereum project folder)
 ```
-
+embark blockchain
 ```
+Wait a little bit till the generation of [DAG file](https://github.com/ethereum/wiki/wiki/Ethash-DAG) will be finished.
 
-5. Run Univereum project (from univereum project folder)
+5. Run Univereum project in separate terminal, together with `embark blockchain` (from univereum project folder)
 ```
 embark run
 ```
+
+_Tip:_ You can run blockchain in a background in the same terminal:
+```
+embark blockchain &>/dev/null &
+``` 
 
 Now all Ethereum smart-contracts must be compiled and deployed to a private blockchain, and a web server with UI must be up and running on http://localhost:8000
