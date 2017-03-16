@@ -9,7 +9,7 @@ curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
 sudo apt-get install nodejs build-essential
 ```
 
-2. [Install geth (Ethereum node)](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum)
+2. [Install geth (Ethereum node)](https://ethereum.github.io/go-ethereum/install/)
 ```
 sudo apt-get install software-properties-common
 sudo add-apt-repository -y ppa:ethereum/ethereum
