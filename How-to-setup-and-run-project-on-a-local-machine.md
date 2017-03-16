@@ -31,7 +31,7 @@ npm install
 ```
 embark blockchain
 ```
-Wait a little bit till the generation of [DAG file](https://github.com/ethereum/wiki/wiki/Ethash-DAG) will be finished.
+Wait a little bit till the generation of [DAG file](https://github.com/ethereum/wiki/wiki/Ethash-DAG) will be finished: `Done generating DAG for epoch 0`
 
 6. Run Univereum project in separate terminal, together with `embark blockchain` (from univereum project folder)
 ```
