@@ -41,6 +41,7 @@ embark run
 _Tip:_ You can run blockchain in a background in the same terminal:
 ```
 embark blockchain &>/dev/null &
+embark run
 ``` 
 
 Now all Ethereum smart-contracts must be compiled and deployed to a private blockchain, and a web server with UI must be up and running on http://localhost:8000
