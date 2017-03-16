@@ -1,6 +1,6 @@
 Univereum project can be run on Linux, Windows or Mac.
 
-In this guide we will use Ubuntu 16.04, installation steps for other OS are similar. Let's assume that you have already cloned project git repo on your local machine. To run Univereum please do next steps:
+In this guide we will use Ubuntu 16.04, installation steps for other OS are similar. Let's assume that you have already cloned project git repo on your local machine. To run Univereum please do next 6 steps:
 
 1. [Install node.js](https://nodejs.org/en/download/current/) (tested with v7.7.2)
 for Ubuntu:
@@ -27,13 +27,13 @@ sudo npm -g install embark
 npm install
 ```
 
-4. Start Ethereum private blockchain (from univereum project folder)
+5. Start Ethereum private blockchain (from univereum project folder)
 ```
 embark blockchain
 ```
 Wait a little bit till the generation of [DAG file](https://github.com/ethereum/wiki/wiki/Ethash-DAG) will be finished.
 
-5. Run Univereum project in separate terminal, together with `embark blockchain` (from univereum project folder)
+6. Run Univereum project in separate terminal, together with `embark blockchain` (from univereum project folder)
 ```
 embark run
 ```
