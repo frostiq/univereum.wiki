@@ -32,6 +32,11 @@ embark blockchain
 ```
 Wait a little bit till the generation of [DAG file](https://github.com/ethereum/wiki/wiki/Ethash-DAG) will be finished: `Done generating DAG for epoch 0`
 
+If `embark blockchain` fails with an error, try to create a new account. Use password from `config/development/password` file
+```
+geth --datadir=".embark/development/datadir" account new
+```
+
 6. Run Univereum project in separate terminal, together with `embark blockchain` (from univereum project folder)
 ```
 embark run
