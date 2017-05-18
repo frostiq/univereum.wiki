@@ -50,3 +50,8 @@ embark run
 ``` 
 
 Now all Ethereum smart-contracts must be compiled and deployed to a private blockchain, and a web server with UI must be up and running on http://localhost:8000
+
+Also you can connect Mist browser to geth node:
+```
+mist --rpc .embark/development/datadir/geth.ipc
+```
