@@ -330,6 +330,9 @@ Bitcoin плохо подходит в качестве базового про�
 проекту Ethereum.
 
 ## 2.4 Платформа Ethereum
+
+[Devcon2: Ethereum in 25 Minutes](https://www.youtube.com/watch?v=66SaEDzlmP4)
+
 Ethereum — платформа для создания децентрализованных онлайн-сервисов на
 базе технологии blockchain (Đapps, Decentralized applications,
 децентрализованных приложений). Данная платформа реализует концепцию
