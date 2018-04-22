@@ -16,9 +16,9 @@ sudo apt-get update
 sudo apt-get install ethereum
 ```
 
-3. [Install Embark framework](http://embark.readthedocs.io/en/2.4.0/installation.html) (tested with v2.4.0)
+3. [Install Truffle framework](http://truffleframework.com/) (tested with v4.1.7)
 ```
-sudo npm -g install embark
+npm install -g truffle
 ```
 
 4. Install npm project dependencies (from univereum project folder)
@@ -26,32 +26,20 @@ sudo npm -g install embark
 npm install
 ```
 
-5. Start Ethereum private blockchain (from univereum project folder)
+5. Start Truffle development console (from univereum project folder)
 ```
-embark blockchain
-```
-Wait a little bit till the generation of [DAG file](https://github.com/ethereum/wiki/wiki/Ethash-DAG) will be finished: `Done generating DAG for epoch 0`
-
-If `embark blockchain` fails with an error, try to init new blockchain from the genesis block and create a new account. Use password from `config/development/password` file
-```
-geth --datadir=".embark/development/datadir" account new
-geth --datadir=".embark/development/datadir" init config/development/genesis.json
+truffle develop
 ```
 
-6. Run Univereum project in separate terminal, together with `embark blockchain` (from univereum project folder)
+6. Compile and migrate the smart contracts.
+
+Note inside the development console we don't preface commands with truffle.
 ```
-embark run
+compile
+migrate
 ```
 
-_Tip:_ You can run blockchain in a background in the same terminal:
+7. Run the webpack server for front-end hot reloading (outside the development console).
 ```
-embark blockchain &>/dev/null &
-embark run
-``` 
-
-Now all Ethereum smart-contracts must be compiled and deployed to a private blockchain, and a web server with UI must be up and running on http://localhost:8000
-
-Also you can connect Mist browser to geth node:
-```
-mist --rpc .embark/development/datadir/geth.ipc
-```
+// Serves the front-end on http://localhost:3000
+npm run start
