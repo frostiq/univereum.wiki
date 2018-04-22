@@ -8,30 +8,22 @@ curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
 sudo apt-get install nodejs build-essential
 ```
 
-2. [Install geth (Ethereum node)](https://ethereum.github.io/go-ethereum/install/)
-```
-sudo apt-get install software-properties-common
-sudo add-apt-repository -y ppa:ethereum/ethereum
-sudo apt-get update
-sudo apt-get install ethereum
-```
-
-3. [Install Truffle framework](http://truffleframework.com/) (tested with v4.1.7)
+2. [Install Truffle framework](http://truffleframework.com/) (tested with v4.1.7)
 ```
 npm install -g truffle
 ```
 
-4. Install npm project dependencies (from univereum project folder)
+3. Install npm project dependencies (from univereum project folder)
 ```
 npm install
 ```
 
-5. Start Truffle development console (from univereum project folder)
+4. Start Truffle development console (from univereum project folder)
 ```
 truffle develop
 ```
 
-6. Compile and migrate the smart contracts.
+5. Compile and migrate the smart contracts.
 
 Note inside the development console we don't preface commands with truffle.
 ```
@@ -39,7 +31,8 @@ compile
 migrate
 ```
 
-7. Run the webpack server for front-end hot reloading (outside the development console).
+6. Run the webpack server for front-end hot reloading (outside the development console).
 ```
 // Serves the front-end on http://localhost:3000
 npm run start
+```
