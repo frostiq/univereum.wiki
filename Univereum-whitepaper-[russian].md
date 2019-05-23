@@ -752,7 +752,7 @@ RPC-вызов соответствующей транзакции над дан
 Далее участник создаёт предложение с полученным байткодом (рисунок 3.6).
 Для этого он вызывает метод *newProposal* контракта Association.
 
-![](https://3zmhhw.dm2301.livefilestore.com/y4mmdDj8OLLD9b8rH3V324nx5Eq-XF4blOlEUtEQM60S2VxeZz2OuK6_ngaTdcXYFvti-sU_q2Wo4WWDUCVApY37oTHDG_2_qG2Mb-glhSkm5wRuciv1JNMlZy2-YtKt3PfZ5yd3Aa9XIwjJJ4wotW5fhHl228gtYLhOq1In9mfySFW801OF56wMJT_7YAtIeX_wXfQSkLMYmGVzI6nvrhzCw?width=364&height=631&cropmode=none)
+![](https://drive.google.com/uc?id=1XHeF6Y_B5niQzXSPUnbwt_BPtZ5y9sJ8)
 
 Рисунок 3.6 – вызов метода *newProposal* контракта Association
 
@@ -767,7 +767,7 @@ RPC-вызов соответствующей транзакции над дан
 
 Содержимое созданного предложения отображено на рисунке 3.7.
 
-![](https://2jmhhw.dm2301.livefilestore.com/y4mLw0cd_dTbpuXzIVKCSnqX-TnP_ONOLsa3wxq2nvpF9E0U2FFy6WEMIXNlsGsLHmaWOww2sQINBITjh6wFWyx2yvlDb4BEVBujyhf_nrkDD1WoOmumLqGaySKHACoQC5e8vz6VlLek8nO9q_rUdIxCyOnAbJlhS6gHjmhoe0bdzTmzQvhyQVDPNTVb1IsZ69NldN42Kl_u1RYUf2O96yqWA?width=691&height=566&cropmode=none)
+![](https://drive.google.com/uc?id=15K6NqtfD0IK6_OsIBkHjDXDmpJwg_2mT)
 
 Рисунок 3.7 – содержимое созданного предложения
 
@@ -779,7 +779,7 @@ Association c указанием номера предложения и инфо
 поддерживают ли они данное предложение или голосуют против него (рисунок
 3.8).
 
-![](https://1pmhhw.dm2301.livefilestore.com/y4mgRMdNsPd3nkowGP1OT2693RyxjM26fBofS-Dmb4oBbeYgdXla-9m1WpELSRJCKo3wfYL-MNFb0ebMKeuuZUhy4stT-mu5iO_RjuLMVKwA5EZCyFnwqjFScSxku71TI5uG3zYiG7x8wir2zaU7RmUIhZlcQeTaAqXOaqVzV1k9Bmaex016hWf2kzOvTvi7sVrYSPk_-6xEh0E1GLqq-dzOg?width=325&height=535&cropmode=none)
+![](https://drive.google.com/uc?id=10cDdEZip1UKSA8mrFqjipt0sZrK9aTFb)
 
 Рисунок 3.8 – вызов метода *vote* контракта Association
 
