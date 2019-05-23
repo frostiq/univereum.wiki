@@ -229,7 +229,7 @@ KECCAK-256, в то время как в системе Bitcoin использу
 изобретения blockchain, например, в системе контроля версий Git, однако
 использовалась для других целей.
 
-![Схема получения хеша транзакций](https://gpauew.dm2301.livefilestore.com/y4mtaowmHTXygEZDBPFLxe4o3VDzOawLNFecc4xszh3Uv-GAS-NrqUf_B7dK6-4D8H9nIOJQpkWgfxNuSxdwDGBWQ9XwaV_9L0VHQRrYmufMhi6cviF-Hltt22SP52hyp4F7ihTTFjYQh8b4xUvsIEusJOJcguDNWmaJFiw4k7zpuCL1KsT-y0dqBVGb2xUVFl8qJtDAp1herGfSRPAvhUWkQ?width=419&height=466&cropmode=none)
+![Схема получения хеша транзакций](https://drive.google.com/uc?id=1R0SL-7ZJgxNBq2UsyMr1tNB1ZZxG4CyB)
 
 Рисунок 2.1 - Схема получения хеша транзакций
 
@@ -503,7 +503,7 @@ Ethereum Classic существенно меньше количества май
 В аналитическом виде данное правило решения о принятии или отклонении
 предложения \(P\) отображено в формулах (1), (2).
 
-![](https://2jlyfq.dm2301.livefilestore.com/y4mABui35c8K9ZXTnPvHArUGagJNKFg_dNQXsGKxoUGD2l4LYroDqwo3yLQDFgvjcC2SXAAYinYbzp8c8EGia1Pz17ieMa1eWfpHiNL6_4ouEyrWhXDYdGnpdcl_RM5P0RNonMojbT9-RybD0fSS7-JG9sbS1gwh11NWyml0W715VkgSkTyc6Yi7N0Y3vvlfJHQQclOwrtDmXaLrBcVU9vsWg?width=518&height=176&cropmode=none)
+![](https://drive.google.com/uc?id=1c9Gm53m6k2AVOE93CERHRva56D0rxPO4)
 
 Приведём несколько примеров предложений, которые могут быть выдвинуты
 участниками системы самоуправления университетом:
@@ -607,7 +607,7 @@ Ethereum Classic существенно меньше количества май
 
 Блок-схема структуры смарт-контрактов представлена на рисунке 3.1.
 
-![](https://05mozg.dm2301.livefilestore.com/y4m9FmmSA1_hwswPJtMoaRKRjP-pD6G82TGV7eYkAWY-5-FcPITiKNsF1MZZlVHNliydv9CfYk5P6_QgGklHVgUrIh12uHFMwqXocRhsyJObHaSwf576Jwm16Aia6gw4mTCSc9As--RR13rj_HR68FGCFIdIJvTt7iKiaJHX-3pXSq5OqwRPlsuX7XYSQ6hK5o3Wr5SPciQGDStt7DYCddp6w?width=552&height=380&cropmode=none)
+![](https://drive.google.com/uc?id=1sSkhky8X572NFBDrGneS0x0QguLXnZvV)
 
 Рисунок 3.1 – структура умных контрактов системы студенческого самоуправления
 
@@ -657,7 +657,7 @@ Ethereum Classic существенно меньше количества май
 JavaScript с подключенными библиотеками для связи с процессом
 Ethereum-ноды, запущенной на компьютере пользователя (рисунок 3.2).
 
-![](https://dqauew.dm2301.livefilestore.com/y4mwKf4h0_nSCvwPqzH_1GlSIhuWjvRHIHqtCqr0Y6uqSzRQUQs48TRxWDOsj-EFecbVeJEMoqJAmR3Hnwk6eCqbJIIem8NVpEXkJui8w50WmFYXt5t0urWp5T3WAykQAzIyKDQxlW7psrh6mpmIwwvLLlJFIQ87cdfouMpZ7SWAclG8dkYornYR-YBjFTHZoPhYnx81ovSdAGfrLJ0xZOL5Q?width=862&height=457&cropmode=none)
+![](https://drive.google.com/uc?id=1Relh7GiFbKbooyZJ54onW4MnKwLxLepl)
 
 Рисунок 3.2 – пример консольного интерфейса
 
@@ -672,7 +672,7 @@ RPC-вызов соответствующей транзакции над дан
 возвращаемое значение.
 
 Пример автосгенерированного интерфейса можно видеть на рисунке 3.3.
-![](https://epauew.dm2301.livefilestore.com/y4m0C2Fwhv1NQzFwNLtRMOtfUmauiqPisSrdvZGIxUzz2X2RGMJTIc7v2bcIv4sTgaOjLx0Z_fH0zDiM6g7BN3dgLlGoUzE8iev_wZmAd9_SYeUJdwoStIpgkLDdDeBLmYLFBJc88iiKqcoEeIRAySJeS6lzpIw7jxubDyLU-KmGshbAbKU5T2gLnFpxDxpBRuBadQ-lDfOxTnJU8sti9mRaA?width=1279&height=983&cropmode=none)
+![](187izIkY5A4ptm25ktqA2kV8o9LElKTge)
 
 Рисунок 3.3 – пример автосгенерированного интерфейса в браузере Mist
 
@@ -719,7 +719,7 @@ RPC-вызов соответствующей транзакции над дан
 |-----------------|------------|------------|------------|------------|
 | *Вес голоса*    | 0          | 300        | 325        | 0          |
 
-![](https://2zmhhw.dm2301.livefilestore.com/y4mkKgK-uosjFWK5UKay410aBMG8btABpPSoaO-6Qcx4kQN5lSA9Zcy1hFrRnTIgqA5do7J-LT0lIM9NwXFXLW1b8Dnu88ouEL8KUgEoV7zMrzblwUrcmnkJThJTluvo8nnItM6Dz-gbVShIxKfKzrX6sUgSOeEBluLWcFN2cBqSwA27ziYLI6y4DqM6Lkz_SUK1TJm9q9pJyhwfBOU6ETMnA?width=376&height=577&cropmode=none)
+![](https://drive.google.com/uc?id=1c7JXucg80r0ufs_Ji5YrlFDH2uETV2vH)
 
 Рисунок 3.4 – вызов метода *delegateVote* контракта Delegation в браузере Mist
 
@@ -745,7 +745,7 @@ RPC-вызов соответствующей транзакции над дан
 байткода предложения произойдет успешно и рейтинг будет переведён
 Участнику 4 со внутреннего счета контракта Association.
 
-![](https://15mhhw.dm2301.livefilestore.com/y4mUMftNWUapos59zGDLJlbUg9CYaCrA8OO-OIc2rCsWQSLI5W-AuIYaWF-a-bPmZgvuXbUAYmuAAKVeX4DobXz-8axJzeHauUWuRPhvI5z5QCw-1Bnb7JcPZJNK2fhSEc74IerVvK7EgZJmSSScRHICooWBjtmKySV1XXCt5uIjT4pLptBuNDvUGgjQPNAfFeyMyxVsBbovxSo2UQjUQ0okw?width=497&height=666&cropmode=none)
+![](https://drive.google.com/uc?id=15-q2vZBspom48fBx0yMCbuchrON2PAZ2)
 
 Рисунок 3.5 – извлечение EVM байткода для создания предложения
 
