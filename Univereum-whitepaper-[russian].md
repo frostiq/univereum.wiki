@@ -330,6 +330,7 @@ Bitcoin плохо подходит в качестве базового про�
 проекту Ethereum.
 
 ## 2.4 Платформа Ethereum
+[![Devcon2: Ethereum in 25 Minutes](https://img.youtube.com/vi/66SaEDzlmP4/0.jpg)](https://www.youtube.com/watch?v=66SaEDzlmP4 "Devcon2: Ethereum in 25 Minutes")
 
 [Devcon2: Ethereum in 25 Minutes](https://www.youtube.com/watch?v=66SaEDzlmP4)
 
